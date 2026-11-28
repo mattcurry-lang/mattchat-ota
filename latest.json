@@ -1,8 +1,8 @@
 {
-  "version": "1.102.1",
-  "url": "https://bqerkvywgxoioocbkxif.supabase.co/storage/v1/object/public/ota/1.102.1/ota-bundle.zip",
-  "checksum": "7cdcc94e53f4c3048a70ea7b059484de9e792f6f7946d2d4655780365d67adf4",
-  "size": 24622335,
-  "publishedAt": "2026-11-28T17:20:00Z",
-  "commit": "f83c0294679391b965af7f40598ccc66dabafa5f"
+  "version": "1.105.1",
+  "url": "https://bqerkvywgxoioocbkxif.supabase.co/storage/v1/object/public/ota/1.105.1/ota-bundle.zip",
+  "checksum": "eff3a5cb19bfcc2c298e74a52de695d31219f49ac4b13429706baafa793533f0",
+  "size": 24624588,
+  "publishedAt": "2026-11-28T17:39:18Z",
+  "commit": "95df4e647f948057d9a718ccf6694736dbd14a10"
 }
